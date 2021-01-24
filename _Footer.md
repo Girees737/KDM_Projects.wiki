@@ -15,11 +15,11 @@ a.
 
 b. Below is the Git-hub screenshot link.
 
-![](https://drive.google.com/file/d/1Sm96VeyH00NdS-OlC0ep499_dnM3gngZ/view?usp=sharing)
+https://drive.google.com/file/d/1Sm96VeyH00NdS-OlC0ep499_dnM3gngZ/view?usp=sharing
 
 c. Below is the ICP code execution screenshot link.
 
-![](https://drive.google.com/file/d/1zwd8iJEbzikJA4QLzLrDcFSX4v4D0kfu/view?usp=sharing)
+https://drive.google.com/file/d/1zwd8iJEbzikJA4QLzLrDcFSX4v4D0kfu/view?usp=sharing
 
 d. 
 
