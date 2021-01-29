@@ -13,13 +13,18 @@ a.
 6. Open source API's to perform the text analysis.
 
 
-b. Below is the Git-hub screenshot link.<br>
+b. Below is the Git-hub screenshots.<br>
 
-![](https://drive.google.com/file/d/1Sm96VeyH00NdS-OlC0ep499_dnM3gngZ/view?usp=sharing)
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_1/Documentation/GIT_HUB_Screenshot.PNG)<br>
 
-c. Below is the ICP code execution screenshot link.<br>
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_1/Documentation/Hit_hub_KDM_repo_screenshot.PNG)
 
-![](https://drive.google.com/file/d/1zwd8iJEbzikJA4QLzLrDcFSX4v4D0kfu/view?usp=sharing)
+
+c. Below is the ICP code execution screenshots.<br>
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_1/Documentation/ICP_SCreenshots.PNG)<br>
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_1/Documentation/Data%20Analysis%20task%20screenshots.PNG)
 
 
 
