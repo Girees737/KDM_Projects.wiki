@@ -14,3 +14,13 @@ Understood the necessity of preprocessing the text data and got to know the open
 ### 3. Lemmetization using Textblob<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/Lemmetization_Screenshot.PNG)
+
+### 4. Parsing<br>
+
+#### a. Dependency Parsing
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/Dependency_Parsing%20using%20Spacy.PNG)
+
+#### b. Shallow Parsing
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/Shallow%20parsing%20using%20spacy.PNG)
