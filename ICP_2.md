@@ -11,14 +11,14 @@ Understood the necessity of preprocessing the text data and got to know the open
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/NER_using_SPACY.PNG)
 
-### 4. Co-reference<br>
+### 3. Co-reference<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/Co-reference.PNG)
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/coref_2.PNG)
 
 
-### 5. Lemmetization using Textblob<br>
+### 4. Lemmetization using Textblob<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_2/Documentation/Lemmetization_Screenshot.PNG)
 
