@@ -31,25 +31,29 @@ PySpark
 
 #### Transformations:
 ##### 1. Map
+Applied it on the tenure column with 2 multiplication and it just duplicated the value  and returned the series of map values. Have printed only the top 5 values for our flexibility.<br>
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Trans_Map.PNG)
 
 ##### 2. FlatMap
+Applied it on the tenure column with 2 multiplication and it just double the value and returned output multiplied by 2. Have printed only the top 5 values for our flexibility.<br>
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Trans_Flat_Map.PNG)
 
 ##### 3. Filter
+Applied it on a tenure column to filter the dataframe records who tenure is greater than 30 and visualized the first 3 records.<br>
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Trans_Filter.PNG)
 
 ##### 4. OrderBy
+Printed the dataframe with order by tenure.<br>
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/TRans_Orderby.PNG)
 
 #### Actions:
-1. Count
-2. Agg
+1. Count : To get the no. of dataframe records
+2. Agg : To aggregate on a numerical column
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Actions_Count_agg.PNG)
 
-3. First
-4. Take<br>
+3. First : To pick the first record of the spark dataframe
+4. Take<br> : To take the n records of the spark dataframe
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Actions_First_Take.PNG)
 
