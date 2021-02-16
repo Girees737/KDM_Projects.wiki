@@ -9,8 +9,11 @@ Importantly, How we can make use of Hadoop spark for unstructured data like text
 ### IDE's Used:
 JupyterNotebook, Colab
 
-Programming Languages:
+### Programming Languages:
 Python, Java(In the background)
+
+### Libraries:
+PySpark
 
 ### Aim: 
 1. To apply atleast 3 spark transformations on a given dataset
@@ -49,3 +52,11 @@ Python, Java(In the background)
 4. Take<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Actions_First_Take.PNG)
+
+### Data Wrangling:
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Data_Wrangling.PNG)
+
+### Implementation Video Link:
+
+![](https://youtu.be/95hPai2SJqc)
