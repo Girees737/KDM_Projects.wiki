@@ -59,4 +59,5 @@ PySpark
 
 ### Implementation Video Link:
 
-![](https://youtu.be/95hPai2SJqc)
+[![IMAGE ALT TEXT](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Libraries_session.PNG)](https://youtu.be/95hPai2SJqc "ICP_4 Task")
+
