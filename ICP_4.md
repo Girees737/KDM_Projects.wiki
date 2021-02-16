@@ -1,6 +1,6 @@
 ## Summary of what I have learned:
 
-In this lesson, I have learn the concepts of Spark and its significance of its usage in real world big data propblems.
+In this lesson, I have learn the concepts of Spark and its significance of its usage in real world big data problems.
 
 I have also understood the difference between dataframes in pandas and RDD's in apsark scale and its logical way of storing the data.
 I have learnt the actions like first, show, take, count, describe etc and transformations like map, flatmap, filtermap, SortBykey etc which will be applied on dataframes and RRD's.
@@ -31,19 +31,19 @@ PySpark
 
 #### Transformations:
 ##### 1. Map
-Applied it on the tenure column with 2 multiplication and it just duplicated the value  and returned the series of map values. Have printed only the top 5 values for our flexibility.<br>
+Applied it on the tenure column with 2 multiplication and it just duplicated the value  and returned the series of map values. Have printed only the top 5 values for our flexibility.
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Trans_Map.PNG)
 
 ##### 2. FlatMap
-Applied it on the tenure column with 2 multiplication and it just double the value and returned output multiplied by 2. Have printed only the top 5 values for our flexibility.<br>
+Applied it on the tenure column with 2 multiplication and it just double the value and returned output multiplied by 2. Have printed only the top 5 values for our flexibility.
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Trans_Flat_Map.PNG)
 
 ##### 3. Filter
-Applied it on a tenure column to filter the dataframe records who tenure is greater than 30 and visualized the first 3 records.<br>
+Applied it on a tenure column to filter the dataframe records who tenure is greater than 30 and visualized the first 3 records.
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Trans_Filter.PNG)
 
 ##### 4. OrderBy
-Printed the dataframe with order by tenure.<br>
+Printed the dataframe with order by tenure.
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/TRans_Orderby.PNG)
 
 #### Actions:
@@ -53,7 +53,7 @@ Printed the dataframe with order by tenure.<br>
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Actions_Count_agg.PNG)
 
 3. First : To pick the first record of the spark dataframe
-4. Take<br> : To take the n records of the spark dataframe
+4. Take : To take the n records of the spark dataframe
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_4/Documentation/Actions_First_Take.PNG)
 
