@@ -33,6 +33,15 @@ c. show your pyLDAvis visualization.<br>
 ![]()
 ![]()
 ![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
 
 1. Coherence score:
 ### Summary:
