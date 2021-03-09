@@ -27,11 +27,11 @@ Protege tool, WebVOWL application<br>
 
 3. Added the object properties as studies and teaches. <br>
 
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_7/Documentation/2_3_triplets.PNG)<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_7/Documentation/2_2_predicates_owl_rep.PNG)<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_7/Documentation/2_2_predicates_owl_rep1.PNG)<br>
-
-![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_7/Documentation/2_3_triplets.PNG)<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_7/Documentation/2_3_triplets_owl_rep.PNG)<br>
 
