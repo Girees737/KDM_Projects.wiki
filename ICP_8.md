@@ -7,7 +7,7 @@
 1. To take Three Text Abstract online (news articles, blogs, etc) <br>
 2. Perform triplet extraction on the Abstracts by using python and have Triplets ready for ontology <S,P,O>.<br>
 
-3. To create the ontologies from the triplet using Protégé tool and:
+3. To create the ontologies from the triplet using Protégé tool and:<br>
 • List the unique Predicates.<br>
 • List the unique Subjects.<br>
 • List the unique Objects. <br>
