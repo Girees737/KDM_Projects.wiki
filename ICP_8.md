@@ -60,3 +60,8 @@ c. List of Predicates<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_8/Documentation/Ontology_Visualization.PNG)
 
+### Summary:
+
+In this Lesson, I have understood how a traditional XML documents can be made to RDF format files. Understood the advantages of RDF over XML file, the purpose of XML file to express their classes and sub classes relationship and properties associated with them and enhanced searching capability of RDF schema.
+
+Also Understood, How RDF Schema uses the RDF/XML design pattern to define classes and properties.
