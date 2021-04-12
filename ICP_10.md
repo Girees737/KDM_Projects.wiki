@@ -10,40 +10,54 @@ In this lesson, I have understood how we can preprocess the text using pandas li
 ### Task-1 : To run the given source code and explanation<br>
 
 1. Loaded the required libraries and downloaded the data<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_1.PNG)<br>
 
 2. Read the downloaded data from the above step and dropped the unnecessary columns as below.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_2.PNG)<br>
 
-3. calculated the polarity based on the rating column.<BR>
+3. calculated the polarity based on the rating column.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_3.PNG)
 
-4. Plotted the count distribution of each sentiment using seaborn library as below.
+4. Plotted the count distribution of each sentiment using seaborn library as below.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_4.PNG)<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_5.PNG)
 
-5. As the positive samples are more, selected only top 8000 samples of positives to overcome imbalancing problem.
+5. As the positive samples are more, selected only top 8000 samples of positives to overcome imbalancing problem.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_6.PNG)
 
-6. Oversampled the the minority classes like neutral and negative to 8000 samples with replacement.
+6. Oversampled the the minority classes like neutral and negative to 8000 samples with replacement.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_7.PNG)
 
 7. Defined a method to clean all the text data for stopwords, case to lower and to remove strings from the data and applied on the text.<br> 
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_8.PNG)
 
 8. One hot encoded the output labels for fitting the data to neural networks.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_9.PNG)
 
-9. Splitted the text data into 70 percent as train data and 30 percent as test data.
+9. Splitted the text data into 70 percent as train data and 30 percent as test data.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_10.PNG)
 
-10. 
-![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_11.PNG)
+10. Applied the count vectorizer and fitted IDF on treain data and transformed test data on the IDF object fitted on train data to prevent the data leakage.<br>
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_11.PNG)<br>
+
+11. Defined the sequential deep neural network with one input layer, 2 hidden layers and one output layer using tensorflow library.<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_12.PNG)
 
-![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_13.PNG)
+12. Fitted the data to deep neural network model with training parameters like batch size of 256 epochs of 100 samples and evaluated the model on test data as below.<br>
+
+![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/1_13.PNG)<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_10/Documentation/2_a_1.PNG)
 
