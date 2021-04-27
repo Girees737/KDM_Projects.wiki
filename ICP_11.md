@@ -1,10 +1,10 @@
-### A. Description of the ICP:<br>
+### Description:<br>
 This ICP is all about the implementation of the basic CNN model using different hyperparameters.
 
-### B. Objective:<br>
+### Objective:<br>
 The main objective of this assignment is to implement a CNN model with a different data set and find the accuracy of it.
 
-### C. Design Implementation:<br>
+### Design Implementation:<br>
 Initially, I have imported all the required libraries to build the model.<br>
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_11/Documents/1.png)<br>
 
@@ -56,10 +56,12 @@ A list of metrics. Since this is a classification problem, we’ll just have Ker
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_11/Documents/7.png)<br>
 
-D. Video Link: https://youtu.be/HQvp63OTICY
+D. Video Link: https://youtu.be/rvrZ95KVtzE
 
 ### Conclusion:
 
-With this ICP, I have learned how an unstructured data like images can be used on CNN in deep neural networks for image classification problems.
+In ICP, I have understood how a sequential model like CNN can be build using keras and tensorflow libraries and how an unstructured data like images can be preprocessed for image classification. 
+
+Also understood the parameters like loss function for evaluating the model accuracy on validation dataset during training and optimizer like Adam for updating model weights in the back propagation.
 
 
