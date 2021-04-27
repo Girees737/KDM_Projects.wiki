@@ -52,7 +52,7 @@ d. One Dense layer to produce a single output e. Use MSE as loss function<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/13.png)<br>
 
-10.Plotted the time series graph which has both train set and predicted test set values on y-axis and months on x-axis.<br>
+10. Plotted the time series graph which has both train set and predicted test set values on y-axis and months on x-axis.<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/14.png)<br>
 
