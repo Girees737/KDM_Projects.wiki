@@ -56,7 +56,7 @@ A list of metrics. Since this is a classification problem, we’ll just have Ker
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_11/Documents/7.png)<br>
 
-D. Video Link: https://youtu.be/rvrZ95KVtzE
+##### Video Link: https://youtu.be/rvrZ95KVtzE
 
 ### Conclusion:
 
