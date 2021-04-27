@@ -5,11 +5,12 @@ This ICP is all about the implementation of the basic LSTM (Long Short-Term Memo
 The main objective of this assignment is to implement an LSTM model with a time series dataset and find the accuracy of it & predict the future information based on the present data.
 
 ### Design Implementation:<br>
-Initially, Imported all the required libraries to build the model.
+Initially, Imported all the required libraries to build the model.<br>
+
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/1.png)<br>
 
-1. For this task, We have considered the Airline passengers series data.
-Forcasting the number of passengers next month using the number of passengers (in units of thousands) of current month.
+1. For this task, We have considered the Airline passengers series data.<br>
+Forcasting the number of passengers next month using the number of passengers (in units of thousands) of current month.<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/2.png)<br>
 
@@ -20,11 +21,11 @@ Forcasting the number of passengers next month using the number of passengers (i
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/4.png)<br>
 
-4. In the next step, splitted the whole data into 2 parts i.e Training and Testing data.
+4. In the next step, splitted the whole data into 2 parts i.e Training and Testing data.<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/5.png)<br>
 
-5. Defined a simple function to convert our single column of data into a two-column dataset: the first column containing this month’s (t) passenger count and the second column containing next month’s (t+1) passenger count, to be predicted.
+5. Defined a simple function to convert our single column of data into a two-column dataset: the first column containing this month’s (t) passenger count and the second column containing next month’s (t+1) passenger count, to be predicted.<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/6.png)<br>
 
