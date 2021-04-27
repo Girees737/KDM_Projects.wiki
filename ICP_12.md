@@ -56,7 +56,7 @@ d. One Dense layer to produce a single output e. Use MSE as loss function<br>
 
 ![](https://github.com/Girees737/KDM_Projects/blob/master/ICP_12/Documents/14.png)<br>
 
-#### Video Link: https://youtu.be/CnP9Dlqgykc<br>
+#### Video Link: https://youtu.be/8WBoRjrhAfg
 
 #### Conclusion:<br>
 
